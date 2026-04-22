@@ -1,0 +1,36 @@
+spring:
+  application:
+    name: study-pilot-agent
+  datasource:
+    url: jdbc:mysql://localhost:3306/studypilot?useUnicode=true&characterEncoding=UTF-8&serverTimezone=UTC
+    username: root
+    password: root
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+  mail:
+    host: smtp.qq.com
+    port: 587
+    username: your_email@qq.com
+    password: your_mail_auth_code
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+  ai:
+    openai:
+      api-key: ${OPENAI_API_KEY:}
+      chat:
+        options:
+          model: gpt-4o-mini
+
+server:
+  port: 8080
+
+studypilot:
+  reminder:
+    default-time: "20:00"
