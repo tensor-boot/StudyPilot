@@ -13,6 +13,9 @@ import java.time.LocalDateTime;
 
 @Component
 @RequiredArgsConstructor
+/**
+ * ReminderWorkflowHandler: 工作流编排相关组件，负责按任务类型执行可解释的步骤。
+ */
 public class ReminderWorkflowHandler implements WorkflowHandler {
 
     private final ReminderToolService reminderToolService;
@@ -24,9 +27,11 @@ public class ReminderWorkflowHandler implements WorkflowHandler {
 
     @Override
     public ChatResponse handle(ConversationSession session, String message) {
+        // Demo 版时间解析采用轻规则；时间不明确时返回缺失提示。
         if (!message.contains("点")) {
             return ChatResponse.builder().taskType("REMINDER").reply("缺少提醒时间字段，请指定具体时间。").build();
         }
+        // 真实执行动作：落库创建提醒任务。
         ReminderCreateRequest req = new ReminderCreateRequest();
         req.setSessionKey(session.getSessionKey());
         req.setTitle(message);

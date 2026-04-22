@@ -5,6 +5,9 @@ import lombok.Data;
 
 @Data
 @Builder
+/**
+ * PlanItem: StudyPilot 核心组件。
+ */
 public class PlanItem {
     private Integer day;
     private String focus;

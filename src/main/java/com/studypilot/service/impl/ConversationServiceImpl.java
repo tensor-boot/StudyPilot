@@ -12,6 +12,9 @@ import org.springframework.stereotype.Service;
 
 @Service
 @RequiredArgsConstructor
+/**
+ * ConversationServiceImpl: 业务服务层，承载可复用的领域逻辑与工具调用。
+ */
 public class ConversationServiceImpl implements ConversationService {
 
     private final ConversationSessionRepository sessionRepository;

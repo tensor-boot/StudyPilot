@@ -4,6 +4,9 @@ import com.studypilot.dto.IntentResult;
 import org.springframework.stereotype.Component;
 
 @Component
+/**
+ * IntentRouter: 任务识别与路由相关定义。
+ */
 public class IntentRouter {
 
     public IntentResult route(String message) {

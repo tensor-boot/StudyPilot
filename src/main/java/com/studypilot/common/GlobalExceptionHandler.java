@@ -9,6 +9,9 @@ import org.springframework.web.bind.annotation.ResponseStatus;
 import org.springframework.web.bind.annotation.RestControllerAdvice;
 
 @RestControllerAdvice
+/**
+ * GlobalExceptionHandler: 工作流编排相关组件，负责按任务类型执行可解释的步骤。
+ */
 public class GlobalExceptionHandler {
 
     @ExceptionHandler(BizException.class)

@@ -11,6 +11,9 @@ import org.springframework.stereotype.Service;
 
 @Service
 @RequiredArgsConstructor
+/**
+ * EmailToolServiceImpl: 业务服务层，承载可复用的领域逻辑与工具调用。
+ */
 public class EmailToolServiceImpl implements EmailToolService {
 
     private final JavaMailSender javaMailSender;

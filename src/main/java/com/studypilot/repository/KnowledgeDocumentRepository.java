@@ -7,6 +7,9 @@ import org.springframework.data.repository.query.Param;
 
 import java.util.List;
 
+/**
+ * KnowledgeDocumentRepository: 数据访问层，封装实体的持久化操作。
+ */
 public interface KnowledgeDocumentRepository extends JpaRepository<KnowledgeDocument, Long> {
 
     @Query("""

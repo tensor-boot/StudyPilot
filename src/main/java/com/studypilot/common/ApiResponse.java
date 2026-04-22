@@ -9,6 +9,9 @@ import lombok.NoArgsConstructor;
 @Builder
 @NoArgsConstructor
 @AllArgsConstructor
+/**
+ * ApiResponse: DTO 对象，定义接口或模块间数据结构。
+ */
 public class ApiResponse<T> {
     private boolean success;
     private String code;

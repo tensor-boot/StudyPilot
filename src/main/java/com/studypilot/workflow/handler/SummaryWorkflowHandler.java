@@ -12,6 +12,9 @@ import org.springframework.stereotype.Component;
 
 @Component
 @RequiredArgsConstructor
+/**
+ * SummaryWorkflowHandler: 工作流编排相关组件，负责按任务类型执行可解释的步骤。
+ */
 public class SummaryWorkflowHandler implements WorkflowHandler {
 
     private final SummaryService summaryService;

@@ -9,6 +9,9 @@ import org.springframework.stereotype.Component;
 import java.util.List;
 
 @Component
+/**
+ * WorkflowDispatcher: 工作流编排相关组件，负责按任务类型执行可解释的步骤。
+ */
 public class WorkflowDispatcher {
 
     private final List<WorkflowHandler> handlers;

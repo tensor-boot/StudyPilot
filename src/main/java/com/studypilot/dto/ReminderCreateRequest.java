@@ -7,6 +7,9 @@ import lombok.Data;
 import java.time.LocalDateTime;
 
 @Data
+/**
+ * ReminderCreateRequest: DTO 对象，定义接口或模块间数据结构。
+ */
 public class ReminderCreateRequest {
     private String sessionKey;
     @NotBlank

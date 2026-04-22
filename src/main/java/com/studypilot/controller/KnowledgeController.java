@@ -11,6 +11,9 @@ import org.springframework.web.bind.annotation.*;
 @RestController
 @RequestMapping("/api/knowledge")
 @RequiredArgsConstructor
+/**
+ * KnowledgeController: HTTP 接口层，负责参数接收、校验与统一响应封装。
+ */
 public class KnowledgeController {
 
     private final KnowledgeService knowledgeService;

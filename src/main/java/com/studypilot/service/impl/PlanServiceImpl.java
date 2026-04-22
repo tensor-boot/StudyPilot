@@ -18,6 +18,9 @@ import java.util.regex.Pattern;
 
 @Service
 @RequiredArgsConstructor
+/**
+ * PlanServiceImpl: 业务服务层，承载可复用的领域逻辑与工具调用。
+ */
 public class PlanServiceImpl implements PlanService {
 
     private final StudyPlanRepository studyPlanRepository;
@@ -25,6 +28,7 @@ public class PlanServiceImpl implements PlanService {
 
     @Override
     public ExtractedPlanParams extractParams(String message) {
+        // Demo 版使用规则抽取，稳定且易解释；后续可替换为 LLM 结构化抽取。
         Integer days = extractInt(message, "(\\d+)\\s*天");
         Integer hours = extractInt(message, "(\\d+)\\s*小时");
         String subject = message.contains("数据库") ? "数据库" : message.contains("操作系统") ? "操作系统" : null;
@@ -41,6 +45,7 @@ public class PlanServiceImpl implements PlanService {
 
     @Override
     public PlanResult generate(ExtractedPlanParams params, String sessionKey) {
+        // 按天生成结构化学习任务，便于后续提醒拆分和邮件发送。
         List<PlanItem> items = new ArrayList<>();
         for (int i = 1; i <= params.getDaysLeft(); i++) {
             items.add(PlanItem.builder()

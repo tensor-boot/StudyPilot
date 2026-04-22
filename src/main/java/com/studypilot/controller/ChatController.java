@@ -11,6 +11,9 @@ import org.springframework.web.bind.annotation.*;
 @RestController
 @RequestMapping("/api")
 @RequiredArgsConstructor
+/**
+ * ChatController: HTTP 接口层，负责参数接收、校验与统一响应封装。
+ */
 public class ChatController {
 
     private final ChatService chatService;

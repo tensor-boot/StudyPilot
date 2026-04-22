@@ -8,6 +8,9 @@ import java.util.List;
 
 @Data
 @Builder
+/**
+ * ExtractedPlanParams: DTO 对象，定义接口或模块间数据结构。
+ */
 public class ExtractedPlanParams {
     private String subject;
     private Integer daysLeft;

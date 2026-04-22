@@ -10,6 +10,9 @@ import org.springframework.web.bind.annotation.*;
 @RestController
 @RequestMapping("/api/reminder")
 @RequiredArgsConstructor
+/**
+ * ReminderController: HTTP 接口层，负责参数接收、校验与统一响应封装。
+ */
 public class ReminderController {
 
     private final ReminderToolService reminderToolService;

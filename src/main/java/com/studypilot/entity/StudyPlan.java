@@ -7,6 +7,9 @@ import lombok.Setter;
 @Entity
 @Getter
 @Setter
+/**
+ * StudyPlan: JPA 实体定义，用于映射数据库表结构。
+ */
 public class StudyPlan extends BaseEntity {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)

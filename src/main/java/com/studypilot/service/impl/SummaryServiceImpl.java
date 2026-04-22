@@ -16,6 +16,9 @@ import java.util.Arrays;
 
 @Service
 @RequiredArgsConstructor
+/**
+ * SummaryServiceImpl: 业务服务层，承载可复用的领域逻辑与工具调用。
+ */
 public class SummaryServiceImpl implements SummaryService {
 
     private final KnowledgeDocumentRepository knowledgeDocumentRepository;

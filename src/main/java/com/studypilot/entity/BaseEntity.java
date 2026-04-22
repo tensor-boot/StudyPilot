@@ -15,6 +15,9 @@ import java.time.LocalDateTime;
 @Setter
 @MappedSuperclass
 @EntityListeners(AuditingEntityListener.class)
+/**
+ * BaseEntity: 公共审计字段基类，统一维护创建时间与更新时间。
+ */
 public abstract class BaseEntity {
 
     @CreatedDate
